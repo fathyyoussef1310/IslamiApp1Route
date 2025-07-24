@@ -21,6 +21,11 @@ class _QurandetailsscreenState extends State<Qurandetailsscreen> {
     arguments = ModalRoute.of(context)!.settings.arguments as SuraDetailsArguments;
     if (SurasLines.isEmpty) loadSuracontents(arguments.index + 1);
   }
+  void dispose()
+  {
+    super.dispose();
+    arguments.mostrecentKey.currentState?.getRefreshMostRecent();
+  }
   @override
   Widget build(BuildContext context)
   {
@@ -57,7 +62,7 @@ class _QurandetailsscreenState extends State<Qurandetailsscreen> {
             SizedBox(height: 16),
             Expanded(
               child: SurasLines.isEmpty
-                  ? Center(child: LinearProgressIndicator(color: ColorsMang.gold,))
+                  ? Center(child: CircularProgressIndicator(color: ColorsMang.gold,))
                   : ListView.builder(
                 padding: EdgeInsets.symmetric(horizontal: 12),
                 itemCount: SurasLines.length,

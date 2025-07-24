@@ -13,6 +13,7 @@ class Qurantab extends StatefulWidget {
 }
 
 class _QurantabState extends State<Qurantab> {
+  GlobalKey<MostRecentWidgetsState>mostRecentKey=GlobalKey<MostRecentWidgetsState>();
   @override
   Widget build(BuildContext context) {
     return Stack(
@@ -51,7 +52,7 @@ class _QurantabState extends State<Qurantab> {
                     ),
                   ),
                 ),
-                MostRecentWidgets(),
+                MostRecentWidgets(key: mostRecentKey,),
                 SizedBox(height: 10),
                    ListView.separated(
                      physics: NeverScrollableScrollPhysics(),
@@ -60,7 +61,7 @@ class _QurantabState extends State<Qurantab> {
                     itemBuilder: (context, index) {
                       return QuranItem(
                         suraModel: SuraModel.suras[index],
-                        index: index,
+                        index: index, mostrecentkey: mostRecentKey,
                       );
                     },
                     separatorBuilder: (context, index) => Divider(color: ColorsMang.white),

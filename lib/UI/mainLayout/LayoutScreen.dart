@@ -47,7 +47,8 @@ class _LayoutscreenState extends State<Layoutscreen> {
             BottomNavigationBarItem( icon: _buildIconWidget(ImagesManger.Radio,isselected:  currentIndex==3) ,label: "Radio"),
             BottomNavigationBarItem( icon: _buildIconWidget(ImagesManger.Statics,isselected:  currentIndex==4) ,label: "SalahTimes"),
           ],
-          onTap: (index) {
+          onTap: (index)
+          {
             setState(()
             {
               currentIndex = index;
@@ -60,7 +61,7 @@ class _LayoutscreenState extends State<Layoutscreen> {
      return isselected? Container(
        decoration: BoxDecoration(
          borderRadius: BorderRadius.circular(66),
-         color: ColorsMang.Grey,
+         color: ColorsMang.offWhite,
        ),
        child: Padding(
          padding: const EdgeInsets.symmetric(vertical: 6.0,horizontal: 26),

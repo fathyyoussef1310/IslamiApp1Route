@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islamiiapp/UI/mainLayout/Tabs/QuranTabs/MostRecentWidgets.dart';
 import 'package:islamiiapp/core/resources/routesManger/Colors_Manger.dart';
 import '../../../../Models/SuraDtailsarguments.dart';
 import '../../../../Models/suraModel.dart';
@@ -9,19 +10,21 @@ import '../../../core/PrefsManager/PrefsManager.dart';
 class  QuranItem extends StatelessWidget {
    SuraModel suraModel;
    int index;
+   GlobalKey<MostRecentWidgetsState>mostrecentkey;
    QuranItem({
     super.key,
     required this.suraModel,
     required this.index,
+     required this.mostrecentkey
   });
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context)  {
     return InkWell(
       onTap: ()
       {
-        prefsManager.getMostRecentSuras();
-        Navigator.pushNamed(context,routesmanager.quranDetails,arguments:SuraDetailsArguments(suraModel: suraModel, index: index));
+        prefsManager.saveSuraindex(index);
+        Navigator.pushNamed(context,routesmanager.quranDetails,arguments:SuraDetailsArguments(suraModel: suraModel, index: index,mostrecentKey: mostrecentkey));
       },
           child: Row(
             children:

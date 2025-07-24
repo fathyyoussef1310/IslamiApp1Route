@@ -2,9 +2,31 @@ import 'package:flutter/material.dart';
 import '../../../../Models/suraModel.dart';
 import '../../../../MostRecentItems/MostRecentItems.dart';
 import '../../../../core/resources/routesManger/Colors_Manger.dart';
-class MostRecentWidgets extends StatelessWidget {
-   MostRecentWidgets({super.key,});
-   // SuraModel suramodel;
+import '../../../core/PrefsManager/PrefsManager.dart';
+
+class MostRecentWidgets extends StatefulWidget {
+  const MostRecentWidgets({super.key});
+
+  @override
+  State<MostRecentWidgets> createState() => MostRecentWidgetsState();
+}
+
+class MostRecentWidgetsState extends State<MostRecentWidgets> {
+  List<SuraModel> mostRecentSuras = [];
+  bool isLoading = true;
+  getRefreshMostRecent() async {
+    mostRecentSuras = await prefsManager.getMostRecentSuras();
+    setState(() {
+      isLoading = false;
+    });
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    getRefreshMostRecent();
+  }
+
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -20,21 +42,31 @@ class MostRecentWidgets extends StatelessWidget {
               fontSize: 18,
               fontWeight: FontWeight.bold,
             ),
-            textAlign: TextAlign.left,
           ),
         ),
-        SizedBox(height: 3),
+        const SizedBox(height: 3),
         SizedBox(
           height: MediaQuery.of(context).size.height * 0.19,
           width: MediaQuery.of(context).size.width * 0.99,
-          child: ListView.separated(
+          child: isLoading
+              ?Center(child: CircularProgressIndicator())
+              : mostRecentSuras.isEmpty
+              ? Center(
+            child: Text(
+              "No recent suras yet.",
+              style: TextStyle(color: Colors.white, fontSize: 16),
+            ),
+          ) : ListView.separated(
             scrollDirection: Axis.horizontal,
-            itemBuilder: (context, index) =>MostRecentItem(),
-            separatorBuilder: (context, index) => SizedBox(width: 10),
-            itemCount: 6,
+            itemBuilder: (context, index) => MostRecentItem(
+              suraModel: mostRecentSuras[index],
+            ),
+            separatorBuilder: (context, index) =>
+            const SizedBox(width: 10),
+            itemCount: mostRecentSuras.length,
           ),
         ),
-        SizedBox(height: 10),
+        const SizedBox(height: 10),
         Align(
           alignment: Alignment.bottomLeft,
           child: Text(
