@@ -8,7 +8,7 @@ class Timetab extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorsMang.offWhite,
+      backgroundColor: ColorsManagerr.offWhite,
     );
   }
 }

@@ -62,7 +62,7 @@ class _SebhatabState extends State<Sebhatab> {
                 Text(
                   "${azkar[currentZikrIndex]}",
                   style: TextStyle(
-                    color: ColorsMang.gold,
+                    color: ColorsManagerr.gold,
                     fontWeight: FontWeight.bold,
                     fontSize: 32,
                   ),
@@ -106,7 +106,7 @@ class _SebhatabState extends State<Sebhatab> {
                       style: TextStyle(
                         fontSize: 32,
                          fontWeight: FontWeight.bold,
-                        color: ColorsMang.gold,
+                        color: ColorsManagerr.gold,
                       ),
                     ),
                     SizedBox(height: 10),
@@ -115,7 +115,7 @@ class _SebhatabState extends State<Sebhatab> {
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.bold,
-                        color: ColorsMang.gold,
+                        color: ColorsManagerr.gold,
                       ),
                     ),
                   ],

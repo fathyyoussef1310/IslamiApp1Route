@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-class ColorsMang{
+class ColorsManagerr{
   static const Color black=Color(0xff202020);
   static const Color gold=Color(0xffFFD482);
   static const Color offWhite=Color(0xffC0A37C);

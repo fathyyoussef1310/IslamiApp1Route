@@ -27,7 +27,7 @@ class _HadetitemwidgetState extends State<Hadetitemwidget> {
       width: 313,
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: ColorsMang.offWhite,
+        color: ColorsManagerr.offWhite,
         borderRadius: BorderRadius.circular(24),
       ),
       child: Column(
@@ -36,8 +36,8 @@ class _HadetitemwidgetState extends State<Hadetitemwidget> {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Image.asset(ImagesManger.LeftQuranShape, color: ColorsMang.black),
-              Image.asset(ImagesManger.RiGHTQuranShape, color: ColorsMang.black),
+              Image.asset(ImagesManger.LeftQuranShape, color: ColorsManagerr.black),
+              Image.asset(ImagesManger.RiGHTQuranShape, color: ColorsManagerr.black),
             ],
           ),
           SizedBox(height: 6),
