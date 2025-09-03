@@ -31,7 +31,7 @@ class Hadestab extends StatelessWidget {
                 Center(
                   child: Image.asset(
                     ImagesManger.IslamiLogoAppBar,
-                    color: ColorsMang.gold,
+                    color: ColorsManagerr.gold,
                     height: 170,
                   ),
                 ),

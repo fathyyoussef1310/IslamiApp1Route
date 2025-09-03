@@ -1,7 +1,5 @@
 import 'dart:core';
 class ImagesManger{
-  static const String SplashScreen="assets/images/splashscreen.png";
-  static const String Branding="assets/images/Branding.png";
   static const String AppBar="assets/images/AppBarLayoutScreen.png";
   static const String QuranIcon="assets/images/QuranIcon.png";
   static const String HadesIcon="assets/images/Bookitembar.png";
