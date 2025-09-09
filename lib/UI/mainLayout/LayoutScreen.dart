@@ -67,7 +67,7 @@ class _LayoutscreenState extends State<Layoutscreen> {
          padding: const EdgeInsets.symmetric(vertical: 6.0,horizontal: 26),
          child: ImageIcon(
              AssetImage(Iconpath),
-             color: ColorsManagerr.white,
+             color: ColorsManagerr.black,
              size: 19,
          ),
        ),
