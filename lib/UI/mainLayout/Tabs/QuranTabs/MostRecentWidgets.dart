@@ -72,7 +72,7 @@ class MostRecentWidgetsState extends State<MostRecentWidgets> {
           child: Text(
             "Suras List",
             style: TextStyle(
-              color: ColorsMang.white,
+              color: ColorsManagerr.white,
               fontSize: 18,
               fontWeight: FontWeight.bold,
             ),

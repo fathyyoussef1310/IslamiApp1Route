@@ -31,14 +31,14 @@ class _QurandetailsscreenState extends State<Qurandetailsscreen> {
   {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: ColorsMang.black,
+        backgroundColor: ColorsManagerr.black,
         centerTitle: true,
         iconTheme: IconThemeData(
-          color: ColorsMang.gold,
+          color: ColorsManagerr.gold,
         ),
         title: Text(
           arguments.suraModel.suraEn,
-          style: TextStyle(color: ColorsMang.gold),
+          style: TextStyle(color: ColorsManagerr.gold),
         ),
       ),
       body: Padding(
@@ -52,7 +52,7 @@ class _QurandetailsscreenState extends State<Qurandetailsscreen> {
                 Expanded(
                   child: Text(
                     arguments.suraModel.suraAr,
-                    style: TextStyle(color: ColorsMang.gold, fontSize: 27),
+                    style: TextStyle(color: ColorsManagerr.gold, fontSize: 27),
                     textAlign: TextAlign.center,
                   ),
                 ),
@@ -62,7 +62,7 @@ class _QurandetailsscreenState extends State<Qurandetailsscreen> {
             SizedBox(height: 16),
             Expanded(
               child: SurasLines.isEmpty
-                  ? Center(child: CircularProgressIndicator(color: ColorsMang.gold,))
+                  ? Center(child: CircularProgressIndicator(color: ColorsManagerr.gold,))
                   : ListView.builder(
                 padding: EdgeInsets.symmetric(horizontal: 12),
                 itemCount: SurasLines.length,
@@ -72,14 +72,14 @@ class _QurandetailsscreenState extends State<Qurandetailsscreen> {
                     margin: EdgeInsets.symmetric(vertical: 18),
                     padding: EdgeInsets.all(10),
                     decoration: BoxDecoration(
-                      border: Border.all(color: ColorsMang.black, width: 1.5),
+                      border: Border.all(color: ColorsManagerr.black, width: 1.5),
                       borderRadius: BorderRadius.circular(12),
-                      color: ColorsMang.offWhite,
+                      color: ColorsManagerr.offWhite,
                     ),
                     child: Text(
                       "${SurasLines[index]} [${index + 1}]",
                       style: TextStyle(
-                        color: ColorsMang.black,
+                        color: ColorsManagerr.black,
                         fontSize: 18,
                       ),
                       textDirection: TextDirection.rtl,
@@ -93,7 +93,7 @@ class _QurandetailsscreenState extends State<Qurandetailsscreen> {
               padding: const EdgeInsets.only(bottom:2.0, top: 12),
               child: Image.asset(
                 'assets/images/UnderQuranMosque.png',
-                color: ColorsMang.gold,
+                color: ColorsManagerr.gold,
                 height: 112,
                 width: 430,
                 fit: BoxFit.contain,

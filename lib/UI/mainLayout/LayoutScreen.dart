@@ -25,7 +25,7 @@ class _LayoutscreenState extends State<Layoutscreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorsMang.black,
+      backgroundColor: ColorsManagerr.black,
       body:Tabs[currentIndex],
       bottomNavigationBar: _buildNavigationBar(),
     );
@@ -61,13 +61,13 @@ class _LayoutscreenState extends State<Layoutscreen> {
      return isselected? Container(
        decoration: BoxDecoration(
          borderRadius: BorderRadius.circular(66),
-         color: ColorsMang.offWhite,
+         color: ColorsManagerr.offWhite,
        ),
        child: Padding(
          padding: const EdgeInsets.symmetric(vertical: 6.0,horizontal: 26),
          child: ImageIcon(
              AssetImage(Iconpath),
-             color: ColorsMang.white,
+             color: ColorsManagerr.white,
              size: 19,
          ),
        ),
