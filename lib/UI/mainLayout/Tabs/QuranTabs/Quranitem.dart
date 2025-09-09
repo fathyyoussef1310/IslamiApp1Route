@@ -24,7 +24,7 @@ class  QuranItem extends StatelessWidget {
       onTap: ()
       {
         prefsManager.saveSuraindex(index);
-        Navigator.pushNamed(context,routesmanager.quranDetails,arguments:SuraDetailsArguments(suraModel: suraModel, index: index,mostrecentKey: mostrecentkey));
+        Navigator.pushNamed(context,RoutesManager.quranDetails,arguments:SuraDetailsArguments(suraModel: suraModel, index: index,mostrecentKey: mostrecentkey));
       },
           child: Row(
             children:
@@ -36,12 +36,12 @@ class  QuranItem extends StatelessWidget {
                     ImagesManger.SuraShape,
                     width: 40,
                     height: 40,
-                    color: ColorsMang.gold,
+                    color: ColorsManagerr.gold,
                   ),
                   Text(
                     "${index + 1}",
                     style:  TextStyle(
-                      color: ColorsMang.gold,
+                      color: ColorsManagerr.gold,
                       fontSize: 18,
                       fontWeight: FontWeight.bold,
                     ),

@@ -12,7 +12,7 @@ class MostRecentItem extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(20),
-        color: ColorsMang.gold,
+        color: ColorsManagerr.gold,
       ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -26,7 +26,7 @@ class MostRecentItem extends StatelessWidget {
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 20,
-                  color: ColorsMang.black,
+                  color: ColorsManagerr.black,
                 ),
               ),
               Text(
@@ -34,7 +34,7 @@ class MostRecentItem extends StatelessWidget {
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 22,
-                  color: ColorsMang.black,
+                  color: ColorsManagerr.black,
                 ),
               ),
               Text(
@@ -42,7 +42,7 @@ class MostRecentItem extends StatelessWidget {
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 17,
-                  color: ColorsMang.black,
+                  color: ColorsManagerr.black,
                 ),
               ),
             ],
